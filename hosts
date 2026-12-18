@@ -1,8 +1,8 @@
 
 # start
 
-172.182.252.137		api.github.com
-140.82.112.22		api.githubcopilot.com
+140.82.114.5		api.github.com
+140.82.113.22		api.githubcopilot.com
 185.199.111.133		avatars.githubusercontent.com
 185.199.111.133		avatars0.githubusercontent.com
 185.199.111.133		avatars1.githubusercontent.com
@@ -12,21 +12,21 @@
 185.199.111.133		avatars5.githubusercontent.com
 185.199.111.133		camo.githubusercontent.com
 140.82.113.22		central.github.com
-172.182.252.132		codeload.github.com
-138.91.182.224		copilot-proxy.githubusercontent.com
+48.202.248.35		codeload.github.com
+20.85.130.105		copilot-proxy.githubusercontent.com
 185.199.111.133		desktop.githubusercontent.com
 185.199.111.133		favicons.githubusercontent.com
-172.182.252.136		ghcr.io
-20.172.24.160		gist.github.com
-16.15.229.249		github-cloud.s3.amazonaws.com
-52.217.113.162		github-com.s3.amazonaws.com
-52.217.67.208		github-production-release-asset-2e65be.s3.amazonaws.com
-52.217.67.208		github-production-repository-file-5c1aeb.s3.amazonaws.com
-52.216.50.2		github-production-user-asset-6210df.s3.amazonaws.com
-185.199.110.105		github.blog
-20.172.24.160		github.com
-140.82.113.18		github.community
-185.199.110.215		github.githubassets.com
+140.82.114.34		ghcr.io
+140.82.114.4		gist.github.com
+52.217.229.50		github-cloud.s3.amazonaws.com
+54.231.229.10		github-com.s3.amazonaws.com
+54.231.227.138		github-production-release-asset-2e65be.s3.amazonaws.com
+54.231.235.218		github-production-repository-file-5c1aeb.s3.amazonaws.com
+52.217.224.226		github-production-user-asset-6210df.s3.amazonaws.com
+185.199.109.105		github.blog
+140.82.112.3		github.com
+140.82.112.18		github.community
+185.199.111.215		github.githubassets.com
 151.101.193.194		github.global.ssl.fastly.net
 185.199.110.153		github.io
 185.199.111.133		github.map.fastly.net
@@ -40,6 +40,6 @@
 
 # github repository: https://github.com/ts-sf/github-hosts
 
-# update at 2026-12-18 04:37:26
+# update at 2026-12-18 13:30:49
 
 # end 
